@@ -14,3 +14,5 @@ NumPy
 requests
 tweepy
 json
+
+**### Important Note: this is a project for Udacity's nanodegree data analysis program, all rights reserved.**
